@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Boom Lift Rental Grand Rapids MI | Fast Local Quotes</title>
-  <meta name="description" content="Request a fast quote for articulating, telescopic, and towable boom lift rentals in Grand Rapids, MI. Serving West Michigan contractors with indoor electric and rough-terrain diesel lifts." />
+  <meta name="description" content="Request fast, competitive quotes on articulating and telescopic boom lift rentals in Grand Rapids, MI. Local delivery and same-day availability." />
   <style>
     :root {
       --bg: #0f172a;
@@ -40,4 +40,321 @@
       background: rgba(234, 179, 8, 0.15);
       color: var(--accent);
       font-weight: 600;
-      font-size: 0.
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      max-width: 680px;
+      margin: 0 auto 0.75rem;
+    }
+
+    header p {
+      color: #cbd5e1;
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    .container {
+      max-width: 620px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.12);
+      border: 1px solid #e2e8f0;
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 0.25rem;
+      color: var(--bg);
+    }
+
+    .card .subtitle {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-family: inherit;
+      background: #fff;
+      transition: border-color 0.15s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--bg);
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 520px) {
+      .row { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.65rem; }
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.9rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      transition: background 0.15s;
+    }
+
+    button[type="submit"]:hover {
+      background: var(--accent-dark);
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .form-status.success {
+      display: block;
+      background: var(--success-bg);
+      color: var(--success-text);
+    }
+
+    .form-status.error {
+      display: block;
+      background: #fee2e2;
+      color: var(--error-text);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.75rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .trust-grid { grid-template-columns: 1fr; }
+    }
+
+    .trust-item {
+      background: var(--surface);
+      border-radius: 10px;
+      padding: 1.1rem;
+      border: 1px solid #e2e8f0;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--bg);
+      margin-bottom: 0.2rem;
+    }
+
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .areas {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Grand Rapids, MI &bull; West Michigan</div>
+    <h1>Need a Boom Lift on Your Jobsite?</h1>
+    <p>Compare availability and rates from local Grand Rapids rental yards. Articulating &amp; telescopic lifts from 34 ft to 135 ft.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Get a Fast Boom Lift Quote</h2>
+      <p class="subtitle">Tell us about your project and we’ll connect you with available local equipment fast.</p>
+
+      <form id="quote-form" action="https://formspree.io/f/mbgypdbn" method="POST">
+        <div class="row">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" name="company" placeholder="Smith Contracting" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="(616) 555-0199" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="lift-type">Lift Type / Height *</label>
+            <select id="lift-type" name="lift_type" required>
+              <option value="" disabled selected>Select height range...</option>
+              <option value="Articulating 34-45 ft">Articulating (34–45 ft)</option>
+              <option value="Articulating 60-80 ft">Articulating (60–80 ft)</option>
+              <option value="Telescopic 40-65 ft">Telescopic (40–65 ft)</option>
+              <option value="Telescopic 80-135 ft">Telescopic (80–135 ft)</option>
+              <option value="Electric / Indoor">Electric / Indoor Slab</option>
+              <option value="Not Sure">Not Sure — Need Advice</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="duration">Rental Duration *</label>
+            <select id="duration" name="duration" required>
+              <option value="" disabled selected>Select duration...</option>
+              <option value="1 Day">1 Day</option>
+              <option value="1 Week">1 Week</option>
+              <option value="2-3 Weeks">2–3 Weeks</option>
+              <option value="1 Month+">1 Month or Longer</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="start-date">Needed By Date *</label>
+            <input type="date" id="start-date" name="start_date" required />
+          </div>
+          <div class="form-group">
+            <label for="zip">Jobsite City / ZIP *</label>
+            <input type="text" id="zip" name="jobsite_location" placeholder="Grand Rapids, 49503" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Terrain / Access Notes (Optional)</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Outdoor rough terrain, indoor non-marking tires, narrow gate, etc."></textarea>
+        </div>
+
+        <button type="submit" id="submit-btn">Get My Boom Lift Quote</button>
+        <div id="form-status" class="form-status" role="status"></div>
+      </form>
+    </section>
+
+    <div class="trust-grid">
+      <div class="trust-item">
+        <strong>Local Yards</strong>
+        <span>Dispatched directly from West Michigan fleets.</span>
+      </div>
+      <div class="trust-item">
+        <strong>Fast Response</strong>
+        <span>Quotes typically sent within 1 business hour.</span>
+      </div>
+      <div class="trust-item">
+        <strong>Flexible Terms</strong>
+        <span>Daily, weekly, and monthly commercial rates.</span>
+      </div>
+    </div>
+
+    <div class="areas">
+      <strong>Service Area:</strong> Grand Rapids &bull; Wyoming &bull; Kentwood &bull; Walker &bull; Grandville &bull; Byron Center &bull; Ada &bull; Rockford &bull; Hudsonville &bull; Holland
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Grand Rapids Boom Lifts. We connect contractors with local equipment rental providers.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('quote-form');
+    const statusBox = document.getElementById('form-status');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      statusBox.className = 'form-status';
+      statusBox.textContent = '';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (res.ok) {
+          form.reset();
+          statusBox.className = 'form-status success';
+          statusBox.textContent = 'Thanks! Your quote request has been received. A local specialist will follow up shortly.';
+        } else {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Something went wrong submitting your request. Please try again.';
+        }
+      } catch (err) {
+        statusBox.className = 'form-status error';
+        statusBox.textContent = 'Network error. Please check your connection and try again.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Get My Boom Lift Quote';
+      }
+    });
+  </script>
+</body>
+</html>
